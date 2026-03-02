@@ -1,0 +1,97 @@
+* {
+    background-color: azure;
+}
+
+h1 {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: green;
+    color: white;
+    height: 40px;
+    border-radius: 20px;
+    text-align: center;
+    padding-top: 5px;
+}
+
+a {
+    text-decoration: none;
+    font-size: 25px;
+    color: black;
+}
+
+a:hover {
+    color: lch(90.26% 91.18 106.92);
+}
+
+div {
+    display: flex;
+    gap: 20px;
+    margin-top: 30px;
+    padding-left: 60%;
+}
+
+marquee {
+
+    font-size: 50px;
+    background-color: rgb(9, 2, 2);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+
+
+    animation: marqueeAnimation 1s ease-in-out infinite;
+}
+
+@keyframes marqueeAnimation {
+    0% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+hr {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.search {
+    /* override generic div rules for this section */
+    display: flex !important;
+    flex-direction: row;
+    justify-content: center; /* keep columns together rather than stretched to edges */
+    align-items: flex-start;
+    flex-wrap: wrap; /* allow wrapping gracefully on narrow screens */
+    gap: 30px;
+    margin: 20px auto 0;
+    padding: 0 5%;
+    font-size: 1rem;
+    max-width: 900px;
+}
+.search-column {
+    flex: 1;
+}
+.search-column.left {
+    /* make heading appear vertical-ish using line breaks in markup */
+    font-size: 1.5rem;
+    font-weight: bold;
+    line-height: 1.4;
+}
+.search-column.center {
+    text-align: center;
+}
+.search-column.right {
+    text-align: left;
+}
+
+.exit {
+    font-size: 20px;
+    color: red;
+    margin-top: 30px;
+}
